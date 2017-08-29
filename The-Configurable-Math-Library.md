@@ -8,7 +8,7 @@ The Configurable Math Library (CML) is a header only, C++11 library supporting d
 
 ### Modern CML (C++11 and later)
 
-Current CML development efforts are directed towards supporting C++11 and later language standards across a variety of [compilers](https://github.com/demianmnave/CML/wiki/Supported-Compilers).  Modern CML is also geared toward extensibility and efficiency, while aiming for api compatibility with CML1 whenever possible.
+Current [CML](https://github.com/demianmnave/CML1) development efforts are directed towards supporting C++11 and later language standards across a variety of [compilers](https://github.com/demianmnave/CML/wiki/Supported-Compilers).  Modern CML is also geared toward extensibility and efficiency, while aiming for api compatibility with CML1 whenever possible.
 
 ### Contributing
 
