@@ -17,5 +17,4 @@ TravisCI:
 - g++-6
 
 #### Locally Tested
-- VS 15 (2017) with Clang-5.0 (`cmake -T LLVM-vs2014`)
-  Note: this relies on binary compatibility between VS 2015 and VS 2017, since Clang-5.0 does not yet fully integrate with VS 2017.
+- VS 15 (2017) 15.4.5
